@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubuntu Image Community</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Ubuntu Image Community: I am because we are</h1>
+    </header>
+
+    <!-- Form Section for Image URL Submission -->
+    <section id="image-submission">
+        <h2>Share an Image</h2>
+        <form id="image-form">
+            <label for="image-url">Image URL:</label>
+            <input type="text" id="image-url" placeholder="https://example.com/image.jpg">
+            <button type="submit">Add Image</button>
+            <p id="error-message" class="error"></p>
+        </form>
+    </section>
+
+    <!-- Gallery Section for Displaying Images -->
+    <section id="image-gallery">
+        <h2>Community Gallery</h2>
+        <div id="gallery-container"></div>
+    </section>
+
+    <!-- Message Board Section -->
+    <section id="message-board">
+        <h2>Community Messages</h2>
+        <form id="message-form">
+            <label for="message-input">Share a Message:</label>
+            <input type="text" id="message-input" placeholder="Write a community message...">
+            <button type="submit">Post Message</button>
+            <p id="message-error" class="error"></p>
+        </form>
+        <div id="messages-container"></div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
